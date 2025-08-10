@@ -1,11 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <!-- En el Head va la configuracion de la pagina -->
+  <meta charset="UTF-8"><!--Esto permite que la pagina acepte caracteres especiales como la Ñ y acentuacion-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--Es el escalado de la pagina-->
+  
+  <!-- Icono que quiero mostrar en mi pestaña en el navegador -->
+  <link rel="shortcut icon" href="/img/debian.png" type="image/x-icon">
+  
+  <!-- Google Fonts son las fuentes que voy a usar en mi proyecto-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+  
+  <!-- Font awesome es la fuente de iconos que voy a usar en mi proyecto-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+  <title>Proyecto Inicial</title><!--Aca va el titulo de la pestaña de la pagina-->
+  <link rel="stylesheet" href=""><!--Aca vinculamos desde iconos, fuentes, y tambien hojas de estilos CSS-->
 </head>
 <body>
+  <!-- ------------El Header es la cabecera, donde va la barra de navegacion, categorias o secciones de usuario o navegacion de mi pagina------------ -->
+  <header>
+    <div class="header__titulo">
+      <img src="/img/debian.png" width="100" alt=""><!-- Linkeo una imagen al html, en este caso en el header de mi proyecto-->
+      <h1>Mis Fotos</h1><!-- Es la itiqueta principal de mi pagina -->
+    </div>
+    
+    <!--Barra de menu-->
+    <nav class="header__menu">
+      <ul class="menu__lista">
+        <li><i class="fa-solid fa-house"></i><a href="">Inicio</a></li>
+        <li><i class="fa-solid fa-graduation-cap"></i><a href="">Fotos</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
   
+  <!-- ------------El Main es el cuerpo o contenido principal de la pagina, donde va las secciones que se va a destacar en la pagina, esto por lo general es lo que cambia pagina a pagina------------ -->
+  <main>
+
+  </main>
+
+  <!-- ------------El Footer es el pie de pagina de mi pagina, en esta seccion van los contactos de la empresa, donde se ubican, quien desarrollo el sitio o derechos reservados------------ -->
+  <footer>
+    <p>Derechos reservados &copy; 2023</p>
+    <p>Contacto: </p>
+  </footer>
 </body>
 </html>
